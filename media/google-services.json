@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "787771469846",
+    "firebase_url": "https://sano-derma-default-rtdb.firebaseio.com",
+    "project_id": "sano-derma",
+    "storage_bucket": "sano-derma.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787771469846:android:f816c8543791a40d8e4537",
+        "android_client_info": {
+          "package_name": "sanoderma.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkkpXsJea6YjxNrF3iUX4KJmEkkkSdC5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
